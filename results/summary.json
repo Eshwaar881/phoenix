@@ -1,0 +1,78 @@
+{
+  "baseline_train_success": 0.0,
+  "final_train_success": 0.8666666666666667,
+  "final_val_success": 0.8888888888888888,
+  "heldout_success": 1.0,
+  "generalization_delta": 1.0,
+  "versions": 7,
+  "rollbacks": 0,
+  "iterations_to_peak": 6,
+  "token_cost": {
+    "prompt_tokens_per_call": 261,
+    "total_tokens": 3132
+  },
+  "final_failure_classes": {},
+  "detection_f1": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "versions_timeline": [
+    {
+      "version": "v0",
+      "status": "baseline",
+      "change": "initial agent (manually written prompt, no learned rules)",
+      "train_success": 0.0,
+      "val_success": 0.0,
+      "prompt_tokens": 79
+    },
+    {
+      "version": "v1",
+      "status": "accepted",
+      "change": "add rule 'select_tool' (verbose) to fix wrong_tool (2 failures)",
+      "train_success": 0.0,
+      "val_success": 0.1111111111111111,
+      "prompt_tokens": 111
+    },
+    {
+      "version": "v2",
+      "status": "accepted",
+      "change": "add rule 'verify_args' (verbose) to fix bad_args (3 failures)",
+      "train_success": 0.06666666666666667,
+      "val_success": 0.4444444444444444,
+      "prompt_tokens": 141
+    },
+    {
+      "version": "v3",
+      "status": "accepted",
+      "change": "add rule 'verify_evidence' (verbose) to fix skipped_verification (3 failures)",
+      "train_success": 0.4666666666666667,
+      "val_success": 0.5555555555555556,
+      "prompt_tokens": 174
+    },
+    {
+      "version": "v4",
+      "status": "accepted",
+      "change": "add rule 'track_state' (verbose) to fix context_loss (3 failures)",
+      "train_success": 0.4,
+      "val_success": 0.7777777777777778,
+      "prompt_tokens": 207
+    },
+    {
+      "version": "v5",
+      "status": "accepted",
+      "change": "add rule 'plan_steps' (verbose) to fix missing_instruction (4 failures)",
+      "train_success": 0.6666666666666666,
+      "val_success": 1.0,
+      "prompt_tokens": 232
+    },
+    {
+      "version": "v6",
+      "status": "accepted",
+      "change": "add rule 'complete_steps' (verbose) to fix premature_answer (4 failures)",
+      "train_success": 0.8666666666666667,
+      "val_success": 0.8888888888888888,
+      "prompt_tokens": 261
+    }
+  ]
+}
